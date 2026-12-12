@@ -28,7 +28,7 @@ Then it:
 
 **Claude Code / Claude desktop (plugin marketplace)**
 ```
-/plugin marketplace add <github-user>/FIND-ME-A-JOB
+/plugin marketplace add islamfayez/find-me-a-job
 /plugin install find-me-a-job@find-me-a-job
 ```
 
