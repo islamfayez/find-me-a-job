@@ -1,0 +1,43 @@
+{
+  "full_name": "Jane Doe",
+  "email": "jane@example.com",
+  "phone": "+971 50 000 0000",
+  "current_location": "Dubai, UAE",
+  "nationality": "Egyptian",
+  "date_of_birth": "2000-01-31",
+  "gender": "Female",
+  "marital_status": null,
+  "target": {
+    "titles": ["Customer Service Representative", "Customer Support Specialist", "Call Center Agent"],
+    "keywords": ["customer service", "customer support", "call center"],
+    "country": "UAE",
+    "cities": ["Dubai", "Abu Dhabi", "Sharjah"],
+    "experience_min": 0,
+    "experience_max": 4,
+    "hard_no": ["sales targets", "female only", "nationals only"]
+  },
+  "platforms": ["LinkedIn", "Naukri Gulf", "Indeed", "Bayt"],
+  "experience": {
+    "years_total": 2,
+    "years_in_target_role": 2,
+    "countries_worked": ["Egypt"],
+    "industries": ["BPO / call center"]
+  },
+  "education": { "highest": "Bachelor", "field": "English", "year": 2024, "high_school": true },
+  "languages": { "Arabic": "Native or bilingual", "English": "Professional" },
+  "work_authorization": {
+    "status": "Visit visa",
+    "expires": "2027-02",
+    "needs_sponsorship": true
+  },
+  "driving_licence": false,
+  "availability": { "notice_period": "Immediately" },
+  "salary": {
+    "current": "35,000 EGP / month",
+    "expected": "AED 4,500 - 5,500 / month"
+  },
+  "preferences": { "shifts": true, "weekends": true, "on_site": true, "relocate_within_country": true },
+  "cv_file_on_sites": "Jane_Doe_CV.pdf",
+  "tracker": { "kind": "claude-sheet", "link": null, "time_zone": "Asia/Dubai" },
+  "confirmed_on": "2026-12-12"
+}

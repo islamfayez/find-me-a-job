@@ -1,0 +1,8 @@
+{
+  "name": "find-me-a-job",
+  "version": "1.0.0",
+  "description": "FIND ME A JOB — interviews the candidate (CV, target role, job-site accounts, salary, notice, contact details, country), then searches LinkedIn, Indeed, Naukri Gulf, Bayt and more, applies with Easy Apply truthfully, and tracks every application.",
+  "author": { "name": "islamfayez" },
+  "license": "MIT",
+  "keywords": ["jobs", "job search", "easy apply", "linkedin", "naukri gulf", "indeed", "bayt", "career"]
+}

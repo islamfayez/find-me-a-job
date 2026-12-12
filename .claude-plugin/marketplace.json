@@ -1,0 +1,12 @@
+{
+  "name": "find-me-a-job",
+  "owner": { "name": "islamfayez" },
+  "plugins": [
+    {
+      "name": "find-me-a-job",
+      "source": "./",
+      "description": "Job-hunt agent: onboarding interview, search, truthful Easy Apply, tracker, daily run.",
+      "version": "1.0.0"
+    }
+  ]
+}
